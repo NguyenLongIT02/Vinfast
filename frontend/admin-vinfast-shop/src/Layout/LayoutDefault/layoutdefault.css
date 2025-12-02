@@ -1,0 +1,74 @@
+.header {
+    background: #fff;
+    height: 70px;
+    border-bottom: 1px solid #edf2f9;
+    position: fixed;
+    width: 100%;
+    display: flex;
+    z-index: 1000;
+}
+
+.header__logo {
+    width: 280px; /* Kích thước thanh logo khi mở */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #edf2f9;
+    transition: all 0.2s;
+}
+
+.header__nav {
+    padding: 10px;
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+}
+
+.header__nav-left {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+}
+
+.header__collapse {
+    cursor: pointer;
+}
+
+.header__logo--collapsed {
+    width: 80px; /* Kích thước thanh logo khi gập */
+    transition: all 0.2s;
+}
+
+.header .header__logo img {
+    width: 135px;
+    height: 65px;
+}
+
+.slider {
+    position: fixed;
+    top: 70px;
+    width: 280px; /* Kích thước thanh điều hướng khi mở */
+    height: calc(100% - 70px); /* Tính chiều cao từ đầu trang */
+    z-index: 1000;
+    overflow-y: auto;
+    transition: all 0.2s; /* Thêm hiệu ứng chuyển động */
+}
+
+.slider.collapsed {
+    width: 80px; /* Kích thước thanh điều hướng khi gập */
+}
+
+.page-container {
+    min-height: 100vh;
+    padding-left: 280px; /* Khoảng cách từ bên trái */
+    transition: all 0.2s ease; /* Thêm hiệu ứng chuyển động */
+}
+
+.page-container.collapsed {
+    padding-left: 80px; /* Khoảng cách từ bên trái khi gập */
+}
+
+.main-content {
+    padding: 95px 25px 25px;
+    min-height: calc(100vh - 65px);
+}

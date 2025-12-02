@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: Mulish, sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #f8f8f8;
+}
+
+.luxsa2-container {
+    font-family: Mulish, sans-serif;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 0px;
+}
+
+.luxsa2-technical-specs h1 {
+    display: flex;
+    color: #fff;
+    margin-bottom: 40px;
+    font-size: 3.5em;
+}
+
+.luxsa2-technical-specs {
+    margin-bottom: 40px;
+    padding: 55px;
+    background-image: url('../assets/luxsa2.0-3.jpg'); /* Ảnh giới thiệu đầu tiên */
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    color: white;
+    height: 655px;
+}
+
+.luxsa2-technical-specs ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: 35%;
+    margin-left: 0;
+}
+
+.luxsa2-technical-specs li {
+    margin-bottom: 35px;
+    width: 80%;
+}
+
+.luxsa2-technical-specs strong {
+    display: block;
+    color: #fff;
+    margin-bottom: 5px;
+    font-size: 1.5em;
+}
+
+.luxsa2-technical-specs span {
+    display: block;
+    color: #fff;
+    font-size: 1.9em;
+}
+
+.luxsa2-description {
+    font-size: 1.1em;
+    margin: 30px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.luxsa2-description p {
+    padding: 20px;
+    width: 80%;
+    font-size: 1.4em;
+}
+
+.luxsa2-description-image {
+    display: block;
+    margin: 0 auto;
+    max-width: 80%;
+    height: auto;
+}
+
+.luxsa2-description h1 {
+    display: flex;
+    color: #0782ce;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.luxsa2-video {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.luxsa2-video h1 {
+    display: flex;
+    color: #0782ce;
+    justify-content: center;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    width: 80%;
+}
+
+.luxsa2-video p {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    font-size: 1.4em;
+    padding: 10px;
+}
+
+.luxsa2-video video {
+    display: flex;
+    width: 80%;
+}
+
+.luxsa2-detailed-info h2 {
+    padding-bottom: 10px;
+}
+
+@media (max-width: 50vw) {
+    .luxsa2-technical-specs ul {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .luxsa2-technical-specs li {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+    }
+
+    .luxsa2-technical-specs li strong,
+    .luxsa2-technical-specs li span {
+        color: #ffffff !important;
+    }
+}
+
+.luxsa2-detailed-info {
+    margin-bottom: 40px;
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+.luxsa2-detailed-info-image {
+    width: 100%;
+}
+
+.luxsa2-detailed-info p {
+    margin-bottom: 10px;
+    color: #555;
+    font-size: 1.4em;
+}
+
+.luxsa2-info-main {
+    display: flex;
+    width: 25%;
+    flex-direction: column;
+}
+
+.luxsa2-info-side {
+    display: flex;
+    width: 45%;
+    align-items: center;
+    justify-content: center;
+}
+
+.luxsa2-interior-images {
+    margin-bottom: 40px;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+
+.luxsa2-interior-images img {
+    display: flex;
+    width: 80%;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.luxsa2-interior-images h2 {
+    margin-bottom: 20px;
+    font-size: 2.4em;
+    color: #0782ce;
+    width: 80%;
+}
+
+.luxsa2-interior-images p {
+    width: 80%;
+    font-size: 1.4em;
+}
+
+@media (max-width: 768px) {
+    .luxsa2-container {
+        width: 95%;
+    }
+
+    .luxsa2-technical-specs {
+        height: auto;
+    }
+
+    .luxsa2-technical-specs strong,
+    .luxsa2-detailed-info p {
+        display: block;
+        width: auto;
+    }
+
+    .luxsa2-interior-images img {
+        width: 100%;
+        max-width: 100%;
+    }
+}

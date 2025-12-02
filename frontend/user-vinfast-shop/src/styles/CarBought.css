@@ -1,0 +1,297 @@
+/* CostEstimate.css */
+.bought .car-bought {
+    padding: 2rem;
+    background-color: #f0f0f5; /* Màu nền dịu nhẹ */
+    color: #333;
+    font-family: Arial, sans-serif;
+    border-radius: 10px; /* Bo tròn các góc của container */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Thêm đổ bóng để tạo độ sâu */
+    animation: fadeIn 1s ease-in-out; /* Thêm hiệu ứng fade-in */
+}
+
+/* Định nghĩa hiệu ứng fadeIn */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.bought .car-bought h2 {
+    text-align: center;
+    color: #008cff;
+    font-size: 2.5rem;
+    /* Larger font size for header */
+}
+
+.bought .content-container {
+    display: flex;
+}
+
+.bought .car-details {
+    flex: 2;
+    margin-right: 2rem;
+}
+
+.bought .car-details .car-image {
+    text-align: center;
+}
+
+.bought .car-details .car-image img {
+    max-width: 925px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+    
+.bought .car-details .car-info {
+    text-align: center;
+    font-size: 1.4rem;
+    /* Larger font size for car info */
+    margin-top: 1rem;
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bought .car-details .car-info h3 {
+    font-size: 1.8rem;
+    /* Larger font size for subheading */
+    margin-bottom: 1rem;
+    color: #008cff;
+}
+
+.bought .car-details .car-info p {
+    margin-bottom: 1rem;
+}
+
+.bought .car-details .car-info .note {
+    font-size: 1rem;
+    color: #777;
+    font-style: italic;
+    margin-top: 2rem;
+}
+
+.bought .selection-section {
+    flex: 1;
+    padding-left: 2rem;
+    border-left: 2px solid #ccc;
+}
+
+.bought .selection-section h3 {
+    font-size: 1.5rem;
+}
+
+.bought .selection-section p,
+.bought .selection-section label {
+    font-size: 1.2rem;
+    color: #555;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 190%;
+    margin: 0.5rem 0;
+}
+.bought .radio-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Thêm khoảng cách giữa các radio button */
+}
+
+.bought .radio-label {
+    display: flex;
+    align-items: center;
+    border: 1px solid #000000;
+    padding: 10px;
+    width: auto; /* Đặt auto để không giới hạn chiều rộng */
+    margin-bottom: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.bought .radio-label:hover {
+    background-color: #f0f0f0;
+}
+
+.bought .radio-label input[type="radio"] {
+    display: none;
+}
+
+.bought .radio-custom {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #000000;
+    margin-right: 10px;
+    border-radius: 50%;
+    position: relative;
+}
+
+.bought .radio-label input[type="radio"]:checked+.radio-custom::after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #000;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+}
+
+.bought .battery-info {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.bought .battery-info p {
+    margin: 0.5rem 0;
+}
+
+.bought .battery-info strong {
+    color: #d9534f;
+    font-weight: bold;
+    display: block;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.bought .vat-note {
+    font-size: 0.8rem !important;
+    /* Chữ nhỏ hơn với !important */
+    color: #777;
+    margin-top: 0.5rem;
+}
+
+.bought .progress-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.bought .progress-step {
+    width: 33%;
+    text-align: center;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.bought .progress-step.active {
+    background-color: #008cff;
+    color: #fff;
+}
+
+.bought .progress-step.completed::after {
+    content: "✓";
+    margin-left: 8px;
+    color: rgb(2, 255, 2);
+    font-weight: bold;
+}
+
+.bought .error-message {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.bought .next-button,
+.bought .confirm-button {
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    color: #fff;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s; /* Thêm hiệu ứng cho box-shadow */
+}
+
+.bought .next-button:hover,
+.bought .confirm-button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Thêm đổ bóng khi hover */
+}
+
+.bought .next-button:disabled,
+.bought .confirm-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.bought .car-owner-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.bought .car-owner-info label {
+    font-size: 1.1rem !important;
+    margin-bottom: 1rem !important;
+    display: flex !important;
+    justify-content: space-between !important; /* Căn đều hai bên trái phải */
+    align-items: center !important; /* Căn giữa theo chiều dọc */
+}
+
+.bought .car-owner-info label span {
+    flex: 1 !important; /* Chiếm toàn bộ không gian còn lại */
+}
+
+.bought .car-owner-info input,
+.bought .car-owner-info select {
+    padding: 0.5rem !important;
+    font-size: 1rem !important;
+    border: 1px solid #ccc !important;
+    border-radius: 5px !important;
+    width: 300px !important; /* Đặt cùng kích thước để thẳng hàng mép phải */
+}
+
+.bought .radio-label {
+    display: flex !important;
+    align-items: center !important;
+    border: 1px solid #000 !important;
+    padding: 10px !important;
+    width: auto !important; /* Đặt auto để không giới hạn chiều rộng */
+    height: auto;
+    border-radius: 5px !important;
+    cursor: pointer !important;
+    transition: background-color 0.3s ease !important;
+}
+
+.bought .radio-label:hover {
+    background-color: #f0f0f0 !important;
+}
+
+.bought .radio-custom {
+    width: 20px !important;
+    height: 20px !important;
+    border: 1px solid #000 !important;
+    margin-right: 10px !important;
+    border-radius: 50% !important;
+    position: relative !important;
+}
+
+.bought .radio-label input[type="radio"]:checked + .radio-custom::after {
+    content: "" !important;
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
+    background: #000 !important;
+    position: absolute !important;
+    top: 4px !important;
+    left: 4px !important;
+}
+
+.bought .error-message {
+    color: red !important;
+    font-size: 0.9rem !important;
+    margin-top: 0.5rem !important;
+}

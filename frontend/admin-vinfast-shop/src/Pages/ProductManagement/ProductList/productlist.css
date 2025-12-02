@@ -1,0 +1,65 @@
+.ant-pagination-item {
+    border-radius: 50% !important; /* Đặt hình tròn */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+/* Tạo khoảng cách giữa các nút pagination */
+.ant-pagination-item:not(.ant-pagination-item-active) {
+    margin-right: 8px; 
+}
+
+/* Đổi màu nút đang được active */
+.ant-pagination-item-active {
+    background-color: #3F87F5 !important ; /* Màu xanh của Ant Design */
+    color: white !important;
+    border-color: #1890ff;
+}
+
+.ant-pagination .ant-pagination-item-active a {
+    color: aliceblue !important;
+}
+
+.main-content {
+    background-color: #fff;
+}
+.ant-select-selector {
+    background-color: #fff !important;
+    border-radius: .25rem !important;
+    padding: 0 11px !important;
+    height: 2.6625rem !important;
+}
+
+.ant-select-single {
+    font-size: 14px;
+    height: auto;
+}
+
+a.ant-btn {
+    padding-top: .65rem !important;
+    line-height: 1.25;
+    color: #fff;
+}
+
+.ant-btn-primary {
+    background-color: #3f87f5;
+    border-color: #3f87f5;
+    color: #fff !important;
+}
+
+.ant-btn {
+    font-size: .875rem;
+    padding: .65rem 1.75rem;
+    line-height: 1.25;
+    border-color: #edf2f9;
+    color: #53535f;
+    height: 2.5rem;
+}
+
+.ant-btn-circle {
+    padding: 0;
+    min-width: 2.5rem !important;
+    border-radius: 50%;
+}

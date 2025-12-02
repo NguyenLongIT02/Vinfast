@@ -1,0 +1,8 @@
+.form-control {
+    padding: .55rem 1rem !important;
+    height: auto;
+    color: #53535f;
+    border: 1px solid #edf2f9 !important;
+    font-size: .875rem !important;
+    line-height: 1.5;
+}

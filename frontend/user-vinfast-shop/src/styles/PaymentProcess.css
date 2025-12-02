@@ -1,0 +1,88 @@
+.payment-process-wrapper {
+    padding: 2rem;
+    background-color: #f0f0f5;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+.payment-process-wrapper .payment-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.payment-process-wrapper .payment-content h2 {
+    color: #008cff;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.payment-process-wrapper .payment-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.payment-process-wrapper .payment-details,
+.payment-process-wrapper .payment-qr {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+    width: 100%;
+    max-width: 600px;
+}
+
+.payment-process-wrapper .payment-details p,
+.payment-process-wrapper .payment-qr p {
+    margin: 0.5rem 0;
+}
+
+.payment-process-wrapper .payment-note {
+    font-size: 1rem;
+    color: #777;
+    font-style: italic;
+    margin-top: 2rem;
+    width: 100%;
+    max-width: 600px;
+}
+
+.payment-process-wrapper .qr-code {
+    width: 200px;
+    height: 200px;
+    margin-top: 1rem;
+}
+
+.payment-process-wrapper .car-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Căn giữa theo chiều ngang */
+    width: 60%;
+}
+
+.payment-process-wrapper .car-image {
+    margin: 50px -120px 0px 50px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-process-wrapper .back-to-home-button {
+    margin-top: 2rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #008cff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.payment-process-wrapper .back-to-home-button:hover {
+    background-color: #005bb5;
+}
